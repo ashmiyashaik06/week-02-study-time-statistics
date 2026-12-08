@@ -1,0 +1,8 @@
+Before submitting:
+[ ] Read README.md
+[ ] Run: pip install -r requirements.txt
+[ ] Run: python study_time_statistics.py
+[ ] Check output.txt and loss_comparison.png
+[ ] Add this folder to a GitHub repository
+[ ] Make the repository accessible to your instructor
+[ ] If required, add exact Sheet 3 walkthrough inputs/code after obtaining Sheet 3

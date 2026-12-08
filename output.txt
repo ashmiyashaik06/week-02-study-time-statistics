@@ -1,0 +1,75 @@
+=================================================================
+WEEK 02: STUDY-TIME STATISTICS
+=================================================================
+
+1. INPUT DATA
+Study hours: [1.  1.5 2.  2.5 3.  3.5 4.  5. ]
+Quiz marks:  [42. 48. 55. 62. 68. 74. 81. 88.]
+
+2. DESCRIPTIVE STATISTICS
+Mean study hours:              2.8125
+Median study hours:            2.7500
+Population variance (ddof=0):  1.5586
+Sample variance (ddof=1):      1.7812
+Population std deviation:      1.2484
+Sample std deviation:          1.3346
+
+3. DOT PRODUCT, COVARIANCE AND CORRELATION
+Vector A: [1 2 3]
+Vector B: [4 5 6]
+Dot product A.B: 32
+Sample covariance (study hours, marks): 21.3036
+Pearson correlation:                    0.9950
+
+4. OUTLIER TEST
+Original data:        [1.  1.5 2.  2.5 3.  3.5 4.  5. ]
+Data with outlier:    [ 1.   1.5  2.   2.5  3.   3.5  4.  25. ]
+Original mean:        2.8125
+Mean with outlier:    5.3125
+Original median:      2.7500
+Median with outlier:  2.7500
+Original population variance: 1.5586
+Variance with outlier:        56.2461
+
+5. CONSTANT-VECTOR TEST
+Constant vector: [5. 5. 5. 5. 5. 5. 5. 5.]
+Mean: 5.0000
+Population variance: 0.0000
+Standard deviation: 0.0000
+Correlation is undefined: standard deviation is zero.
+
+6. GRADIENT DESCENT COMPARISON
+Learning rate 0.01:
+  Final weight: 0.992676
+  Final bias:   0.000000
+  Initial loss: 1.000000
+  Final loss:   0.009986
+Learning rate 0.1:
+  Final weight: 0.994997
+  Final bias:   -0.000000
+  Initial loss: 1.000000
+  Final loss:   0.009981
+
+Graph saved as: loss_comparison.png
+
+7. OBSERVATIONS
+- The mean is affected strongly by an unusually large outlier.
+- The median changes much less than the mean in this example.
+- A constant vector has zero variance and zero standard deviation.
+- Correlation is undefined when either variable has zero standard deviation.
+- Compare the final losses above: a lower loss indicates a closer fit.
+- Correlation describes association; it does not prove causation.
+
+Note: This is synthetic sample data created for the mini-lab.
+
+ERRORS:
+Spreadsheet runtime warmup failed during python startup
+Traceback (most recent call last):
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/patches/warm_spreadsheet_runtime_on_startup.py", line 26, in warm_spreadsheet_runtime_on_startup
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 785, in warm_spreadsheet_runtime
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 718, in _warm_feature_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 509, in _warm_drawing_and_image_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/generated/interface/models.py", line 32861, in bring_to_front
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/remote.py", line 764, in __call__
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/client.py", line 175, in call
+artifact_tool.rpc.client.RemoteError: Element ordering requires an owning element collection.
